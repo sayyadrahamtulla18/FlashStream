@@ -1,0 +1,35 @@
+# Maven & Java
+target/
+*.jar
+*.war
+*.class
+hs_err_pid*
+replay_pid*
+*.log
+
+# Node / Vite / React
+node_modules/
+dist/
+.vite/
+npm-debug.log*
+*.tsbuildinfo
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Impeccable ephemeral paths (keep PRODUCT.md, DESIGN.md, config.json, design.json tracked)
+.impeccable/
+.agent/
+.agents/
+
+# Load test exports
+*-summary.json
+
+# OS & IDEs
+.DS_Store
+.idea/
+*.iml
+.vscode/
+*.swp

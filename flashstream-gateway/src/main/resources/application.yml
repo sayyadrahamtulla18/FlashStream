@@ -1,0 +1,28 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: flashstream-gateway
+  threads:
+    virtual:
+      enabled: true
+
+flashstream:
+  gateway:
+    api-base-url: ${API_BASE_URL:http://localhost:8081}
+    worker-base-url: ${WORKER_BASE_URL:http://localhost:8082}
+    rate-limit:
+      capacity: 100
+      refill-per-second: 50
+    load-shedding:
+      max-cpu-load: 0.85
+      max-heap-usage: 0.85
+  security:
+    admission-secret: ${ADMISSION_SECRET:flashstream-super-secret-signing-key-2026}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,prometheus

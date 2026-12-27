@@ -1,0 +1,42 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: flashstream-api
+  threads:
+    virtual:
+      enabled: true
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: ${REDIS_PORT:6379}
+  kafka:
+    bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:localhost:9092}
+    producer:
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.springframework.kafka.support.serializer.JacksonJsonSerializer
+      acks: all
+      retries: 3
+      properties:
+        enable.idempotence: true
+
+flashstream:
+  security:
+    admission-secret: ${ADMISSION_SECRET:flashstream-super-secret-signing-key-2026}
+    admission-ttl-seconds: 120
+    require-admission-token: ${REQUIRE_ADMISSION_TOKEN:true}
+  reservation:
+    ttl-seconds: 300
+    checkout-base-url: https://checkout.flashstream.io/pay
+  kafka:
+    topic-order-reserved: order.reserved
+  waiting-room:
+    admit-batch-size: 500
+    admit-interval-ms: 1000
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,prometheus
