@@ -33,16 +33,28 @@ $$\text{Initial Stock} = \text{Available Stock}_t + \text{Active Reservations (3
 
 ## Screenshots & UI Showcase
 
-| Customer Storefront (`:5173`) | SRE & Load Console (`:5174`) |
+| Customer Storefront (`:5173`) | SRE Console — Overview (`:5174`) |
 | :---: | :---: |
-| ![FlashStream Storefront](./docs/screenshots/storefront/1440x900.png) | ![FlashStream SRE Console](./docs/screenshots/simulator/1440x900.png) |
+| ![FlashStream Storefront](./docs/screenshots/storefront/1440x900.png) | ![FlashStream SRE Console Overview](./docs/screenshots/simulator/1440x900.png) |
+
+| SRE Console — Campaigns & Seeding | SRE Console — Load & k6 Simulator |
+| :---: | :---: |
+| ![SRE Console Campaigns](./docs/screenshots/simulator-campaigns/1440x900.png) | ![SRE Console Load Simulator](./docs/screenshots/simulator-load/1440x900.png) |
+
+| SRE Console — Live Telemetry & Traces | SRE Console — Infra Health & Nodes |
+| :---: | :---: |
+| ![SRE Console Telemetry](./docs/screenshots/simulator-telemetry/1440x900.png) | ![SRE Console Infra Health](./docs/screenshots/simulator-infra/1440x900.png) |
 
 <details>
 <summary><b>Click to view responsive mobile captures (390×844)</b></summary>
 
-| Storefront Mobile | SRE Console Mobile |
+| Storefront Mobile | SRE Overview Mobile |
 | :---: | :---: |
 | ![Storefront Mobile](./docs/screenshots/storefront/390x844.png) | ![SRE Console Mobile](./docs/screenshots/simulator/390x844.png) |
+
+| Campaigns Mobile | Infra Health Mobile |
+| :---: | :---: |
+| ![Campaigns Mobile](./docs/screenshots/simulator-campaigns/390x844.png) | ![Infra Health Mobile](./docs/screenshots/simulator-infra/390x844.png) |
 
 </details>
 

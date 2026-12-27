@@ -58,7 +58,13 @@ export default function App() {
     return saved ? saved === 'dark' : true;
   });
 
-  const [page, setPage] = useState<PageId>('overview');
+  const [page, setPage] = useState<PageId>(() => {
+    const p = new URLSearchParams(window.location.search).get('page');
+    if (p === 'campaigns' || p === 'load' || p === 'telemetry' || p === 'infra' || p === 'overview') {
+      return p;
+    }
+    return 'overview';
+  });
   const [mobileNavOpen, setMobileNavOpen] = useState(false);
   const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
 
